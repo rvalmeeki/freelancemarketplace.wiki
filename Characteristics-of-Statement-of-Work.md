@@ -10,4 +10,4 @@ Execution Measures. This segment indicates how the client will decide if the tem
 
 Payment: This segment archives how and when a finished function will be invoiced and when installment will be planned.
 
-Know more details here [what is statement of work](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
+Know more details here [what is sow](https://www.fieldengineer.com/blogs/what-is-statement-of-work-sow/)
